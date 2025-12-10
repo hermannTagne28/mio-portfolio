@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 125%;
+  font-family: sans-serif, verdana;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  height: 100vh;
+  background-image: linear-gradient(200deg,blue, green);
+  overflow-y: scroll;
+}
+
+
+/*my header */
+
+.my-header {
+  position: fixed;
+  left: 0;
+  right: 0;
+  a {
+    text-decoration: none;
+    font-size: 1.5rem;
+  }
+
+  /*the title mio portolio*/
+
+  .mio-portfolio {
+    text-align: center;
+    font-weight: bold;
+  }
+
+  /*my hamburger menu*/
+  .hamburger-menu {
+    position: relative;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+
+
+    input {
+      appearance: none;
+      width: 2.5rem;
+      height: 2.5rem;
+      position: absolute;
+      right: 43%;
+      /*background-color: white;
+      opacity: 0.5;*/
+      top: 0;
+      z-index: 100;
+      &:checked {
+        + .span-1 {
+          transform: rotate(-45deg) translate(-10px, 12px);
+        }
+
+        ~ .span-2 {
+            height: 0;
+            width: 0;
+        }
+
+        ~ .span-3 {
+          transform: rotate(45deg) translate(-5px, -8px);
+        }
+
+        ~ .my-info-menu {
+            height: 9rem;
+        }
+
+    }
+  }
+    .my-info-menu {
+        list-style-type: none;
+        padding-left: 5rem;
+        margin-top: 2rem;
+        height: 0;
+        background-color: rgb(168, 159, 159);
+        overflow: hidden;
+        transition: all 0.5s ease-in;
+
+        > li {
+          margin-bottom: 0.8rem;
+        }
+        
+    }
+
+    span {
+      width: 2.5rem;
+      height: 0.3rem;
+      border: 2px solid;
+      display: block;
+      margin: 0 auto;
+      border-radius: 20px;
+      background-color: black;
+      margin-bottom: 0.4rem;
+      border-radius: 10px;
+      transition: all 0.5s ease-in;
+    }
+  }
+}

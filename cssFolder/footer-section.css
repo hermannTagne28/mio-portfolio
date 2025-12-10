@@ -1,0 +1,35 @@
+.my-footer-section {
+
+  a {
+    text-decoration: none;
+  }
+
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  border: 1px solid;
+  .my-social-media {
+    border: 1px solid;
+    height: 6rem;
+
+    span {
+      font-size: 1.5rem;
+      color: cyan;
+    }
+
+    > a {
+      img {
+        width: 3rem;
+
+        &:first-child {
+          margin-right: 20px;
+        }
+      }
+
+      
+    }
+
+  }
+
+}
